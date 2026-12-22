@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KHUNS-MAS урилга</title>
-<meta name="claude:search" content="Interactive 3D invitation to a small New Year office event, set in a snowy, magical night forest. Visitors tap each 3D sign that rises out of the snow to walk deeper into the woods and reveal the next detail. The walk ends in a clearing where a glowing golden 3D KHUNS-MAS title stands on a snowy mound full of gift sacks before a brightly lit tree, with fireworks. Christmas invite, holiday event e-card, red or green dress code.">
+<meta name="claude:search" content="Interactive 3D invitation to a small winter office event, set in a snowy, magical night forest. Visitors tap each 3D sign that rises out of the snow to walk deeper into the woods and reveal the next detail. The walk ends in a clearing where a glowing golden 3D KHUNS-MAS title stands on a snowy mound full of gift sacks before a brightly lit tree, with fireworks. Christmas invite, holiday event e-card, red or green dress code.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Comfortaa:wght@600;700&family=Lobster&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
@@ -50,13 +50,13 @@ h1{font:400 clamp(40px,8vw,64px)/1.05 Lobster,serif;margin:0 0 14px;color:var(--
 @media (min-aspect-ratio:13/10) and (min-width:820px){#final{left:auto;right:max(28px,3.5vw);bottom:auto;top:50%;width:min(410px,35vw);transform:translate(30px,-50%)}#final.on{transform:translate(0,-50%)}}
 #err{position:fixed;inset:0;display:none;place-items:center;padding:30px;text-align:center}
 </style>
-<canvas id="scene" aria-label="Цастай шинэ жилийн ой"></canvas>
+<canvas id="scene" aria-label="Цастай ид шидтэй ой"></canvas>
 
 <div id="intro">
   <div class="card">
     <p class="pre">Оффисын хамт олондоо</p>
     <h1>Ид шидтэй ой руу тавтай морил</h1>
-    <p class="lead">Цаснаас гарч ирэх самбар бүр дээр дарахад ойн гүн рүү алхаж, шинэ жилийн бяцхан арга хэмжээний нууцууд нэг нэгээрээ илчлэгдэнэ.</p>
+    <p class="lead">Цаснаас гарч ирэх самбар бүр дээр дарахад ойн гүн рүү алхаж, бяцхан арга хэмжээний нууцууд нэг нэгээрээ илчлэгдэнэ.</p>
     <button class="go" id="start" disabled>Ой бэлдэж байна…</button>
   </div>
 </div>
@@ -66,7 +66,7 @@ h1{font:400 clamp(40px,8vw,64px)/1.05 Lobster,serif;margin:0 0 14px;color:var(--
 
 <div id="final" role="dialog" aria-label="Үдэшлэгийн товч мэдээлэл">
   <canvas id="garland" aria-hidden="true"></canvas>
-  <h2>Шинэ жилийн бяцхан арга хэмжээнд урьж байна!</h2>
+  <h2>Бяцхан арга хэмжээнд урьж байна!</h2>
   <p class="sub">Таныг заавал ирээсэй гэж хүлээж байна</p>
   <dl>
     <dt>Огноо</dt><dd>12 сарын 25, Баасан гараг</dd>
@@ -429,7 +429,7 @@ function updatePool(dt){
 
 /* ---------- fonts ---------- */
 await Promise.race([Promise.all([
-  document.fonts.load('400 64px Lobster','Шинэ жилийн ӨөҮү'),
+  document.fonts.load('400 64px Lobster','Хэзээ ӨөҮү'),
   document.fonts.load('700 40px Nunito','Хамгийн ӨөҮү'),
   document.fonts.load('800 40px Nunito','Хамгийн ӨөҮү'),
   document.fonts.load('400 200px "Berkshire Swash"','KHUNS-MAS'),
@@ -437,7 +437,7 @@ await Promise.race([Promise.all([
 
 /* ---------- info panels ---------- */
 const INFO = [
-  {t:'Шинэ жилийн урилга', b:'Бяцхан арга хэмжээ', s:'Ид шидтэй ойн гүнд оффисын хамт олны шинэ жилийн бяцхан арга хэмжээ таныг хүлээж байна'},
+  {t:'', b:'Бяцхан арга хэмжээ', s:'Ид шидтэй ойн гүнд хамт олон тань таныг хүлээж байна'},
   {t:'Хэзээ?', b:'12 сарын 25', s:'Баасан гараг'},
   {t:'Хэдэн цагт?', b:'18:30', s:'цагаас эхэлнэ. Битгий хоцроорой!'},
   {t:'Хаана?', b:'Төв оффис', s:'Эко тауэр, 23 давхарт таныг хүлээж байя 😉'},
