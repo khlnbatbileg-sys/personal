@@ -471,9 +471,10 @@ function panelTexture(d,i){
   c.shadowColor = 'rgba(0,0,0,.35)'; c.shadowBlur = 14; c.shadowOffsetY = 4;
   c.fillStyle = '#f6cf78'; c.font = '400 66px Lobster, serif'; c.fillText(d.t, W/2, 140);
   let fs = 150; c.font = `400 ${fs}px Lobster, serif`; while (c.measureText(d.b).width > 850 && fs > 60){ fs -= 6; c.font = `400 ${fs}px Lobster, serif`; }
-  c.fillStyle = '#fff6e4'; c.fillText(d.b, W/2, 300);
+  const bY = d.t ? 300 : 270, sY = d.t ? 440 : 410, sG = d.t ? 20 : 27;
+  c.fillStyle = '#fff6e4'; c.fillText(d.b, W/2, bY);
   c.font = '700 44px Nunito, sans-serif'; c.fillStyle = 'rgba(255,246,228,.92)'; c.shadowBlur = 8;
-  const lines = wrapLines(c, d.s, 780); lines.forEach((l,k)=> c.fillText(l, W/2, 440 + k*54 - (lines.length-1)*20));
+  const lines = wrapLines(c, d.s, 780); lines.forEach((l,k)=> c.fillText(l, W/2, sY + k*54 - (lines.length-1)*sG));
   const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = maxAniso; return t;
 }
 const PW = 3.2, PH = 2.0;
